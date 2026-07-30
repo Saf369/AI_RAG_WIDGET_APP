@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brutal_yellow">#FFF400</color>
+    <color name="brutal_pink">#FF00FF</color>
+    <color name="brutal_cyan">#00FFFF</color>
+    <color name="brutal_green">#00FF00</color>
+    <color name="brutal_orange">#FF9000</color>
+</resources>
